@@ -65,7 +65,7 @@ Model -	Random Forest
    Fast inference, 
    Reduced false positives using NASA flags
 
-   Streamlit Deployed link - https://exoplanet-ai-2025.streamlit.app/
+   Streamlit Deployed link - https://exoquest-ai.streamlit.app/
 
 🔮 Future Scope     
    SaaS deployment, 
