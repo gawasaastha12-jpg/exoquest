@@ -13,7 +13,12 @@ print("Starting model setup and saving process...")
 
 # Load the Kepler Cumulative Data
 file_name = "exoplanet-ai-data/cumulative_2025.10.03_22.54.46.csv"
-df = pd.read_csv(file_name, skiprows=53)
+try:
+    df = pd.read_csv(file_name)
+    if 'koi_disposition' not in df.columns:
+        df = pd.read_csv(file_name, skiprows=53)
+except Exception:
+    df = pd.read_csv(file_name, skiprows=53)
 
 TARGET = 'koi_disposition'
 
